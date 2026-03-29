@@ -1,0 +1,6 @@
+flask
+streamlit
+requests
+pillow
+paddleocr[doc-parser]
+paddlepaddle
